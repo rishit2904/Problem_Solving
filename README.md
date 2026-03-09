@@ -9,7 +9,7 @@ To clone and run the projects stored in this repository, you will need Git and G
 
 ```bash
 # Clone this repository
-git clone https://github.com/17Arhaan/Problem_Solving.git
+git clone https://github.com/rishit2904/Problem_Solving.git
 # Go into the repository
 cd PSUC
 # Compile the code with GCC
@@ -36,8 +36,3 @@ Contributions to improve the existing code or to add new examples are highly app
 
 The project in this repository is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Contact
-
-- **Name**: Arhaan Girdhar
-- **Email**: [17arhaan@example.com](mailto:arhaan.girdhar@gmail.com)
-- **GitHub**: [17Arhaan](https://github.com/17Arhaan)
